@@ -10,9 +10,9 @@ A switchable pair of pull-ups cuts mean propagation delay from **6.13 ns to 3.13
 
 ## Schematic
 
-![C1 schematic with two high-voltage branches, a NAND latch and two green pulse-controlled pull-ups](assets/schematic.svg)
+![Analog Canvas schematic of C1 showing the two high-voltage branches on the left and the latch and feedback paths on the right](assets/schematic.svg)
 
-[Open full-size schematic](assets/schematic.svg) · The labels match the top cell `C1` in [circuit.json](circuit.json). The drawing uses generic symbols and omits body, isolation and logic supply connections for clarity.
+[Open full-size schematic](assets/schematic.svg) · Drawn in Analog Canvas with the instance and net labels from [C1](circuit.json). Follow the two outer feedback wires from `I20` and `I19` back to the assist transistors `I5` and `I11`. The drawing simplifies body and isolation connections. Logic supply pins are implicit.
 
 ### Follow a rising edge
 
