@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="830" viewBox="0 0 1140 830" role="img">
+<title>Level shifter timing at 5 MHz</title>
+<desc>The input switches from 0 to 3.3 V. The output switches from 6.7 to 10 V. On a rising edge the two modes take 6.003 and 3.015 ns. On a falling edge they take 6.249 and 3.251 ns.</desc>
+<rect width="1140" height="830" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32.00" y="43.00" text-anchor="start" fill="#1f2328" font-size="29" font-weight="700">Level shifting at 5 MHz</text>
+<text x="1108.00" y="42.00" text-anchor="end" fill="#57606a" font-size="19" font-weight="400">200 ns period   /   10 fF load</text>
+<text x="32.00" y="77.00" text-anchor="start" fill="#57606a" font-size="19" font-weight="400">The original and rebuilt traces overlap at this scale. The plots show the rebuilt circuit.</text>
+<line x1="205.00" y1="107.00" x2="205.00" y2="328.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="205.00" y="353.00" text-anchor="middle" fill="#57606a" font-size="17" font-weight="400">−50</text>
+<line x1="426.25" y1="107.00" x2="426.25" y2="328.00" stroke="#afb8c1" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="426.25" y="353.00" text-anchor="middle" fill="#1f2328" font-size="17" font-weight="400">0</text>
+<line x1="647.50" y1="107.00" x2="647.50" y2="328.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="647.50" y="353.00" text-anchor="middle" fill="#57606a" font-size="17" font-weight="400">50</text>
+<line x1="868.75" y1="107.00" x2="868.75" y2="328.00" stroke="#afb8c1" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="868.75" y="353.00" text-anchor="middle" fill="#1f2328" font-size="17" font-weight="400">100</text>
+<line x1="1090.00" y1="107.00" x2="1090.00" y2="328.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="1090.00" y="353.00" text-anchor="middle" fill="#57606a" font-size="17" font-weight="400">150</text>
+<text x="32.00" y="146.00" text-anchor="start" fill="#1f2328" font-size="20" font-weight="700">Input</text>
+<line x1="205.00" y1="115.00" x2="1090.00" y2="115.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="191.00" y="120.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">3.3 V</text>
+<line x1="205.00" y1="165.00" x2="1090.00" y2="165.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="191.00" y="170.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">0 V</text>
+<polyline points="205.00,165.00 424.04,165.00 428.46,115.00 866.54,115.00 870.96,165.00 1090.00,165.00" fill="none" stroke="#1f2328" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.00" y="225.00" text-anchor="start" fill="#0969da" font-size="20" font-weight="700">Fast</text>
+<line x1="205.00" y1="194.00" x2="1090.00" y2="194.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="191.00" y="199.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">10 V</text>
+<line x1="205.00" y1="244.00" x2="1090.00" y2="244.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="191.00" y="249.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">6.7 V</text>
+<polyline points="205.00,244.00 433.41,243.97 446.19,244.01 449.51,244.18 450.17,243.76 450.73,242.77 451.28,240.85 451.61,238.78 452.28,229.79 453.89,197.81 454.42,194.72 454.81,194.20 455.41,194.04 870.25,194.02 871.68,193.90 878.90,194.11 892.83,193.99 894.38,193.83 895.27,193.37 895.60,195.10 895.82,199.05 896.71,229.78 897.13,239.03 897.63,242.85 897.96,243.58 898.46,243.91 1090.00,244.00" fill="none" stroke="#0969da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="32.00" y="304.00" text-anchor="start" fill="#1a7f37" font-size="20" font-weight="700">Ultra-fast</text>
+<line x1="205.00" y1="273.00" x2="1090.00" y2="273.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="191.00" y="278.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">10 V</text>
+<line x1="205.00" y1="323.00" x2="1090.00" y2="323.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="191.00" y="328.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">6.7 V</text>
+<polyline points="205.00,323.00 432.17,323.00 432.67,322.85 433.08,322.10 433.97,321.08 435.18,322.67 436.21,323.20 437.02,323.31 437.49,322.96 437.91,321.91 438.57,317.43 440.12,287.07 440.83,275.99 441.33,273.52 441.66,273.16 442.24,273.03 870.25,273.02 871.68,272.90 878.92,273.13 880.92,272.93 881.95,272.35 882.28,273.88 882.50,277.44 883.84,318.06 884.28,321.91 884.59,322.69 885.06,323.01 1090.00,323.00" fill="none" stroke="#1a7f37" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="647.50" y="382.00" text-anchor="middle" fill="#57606a" font-size="18" font-weight="400">Time from the rising input midpoint (ns)</text>
+<line x1="32.00" y1="406.00" x2="1108.00" y2="406.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="32.00" y="447.00" text-anchor="start" fill="#1f2328" font-size="25" font-weight="700">Delay at the 50% crossing</text>
+<line x1="652.00" y1="440.00" x2="690.00" y2="440.00" stroke="#1f2328" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="701.00" y="446.00" text-anchor="start" fill="#1f2328" font-size="18" font-weight="600">Input</text>
+<line x1="786.00" y1="440.00" x2="824.00" y2="440.00" stroke="#0969da" stroke-width="3"/>
+<text x="835.00" y="446.00" text-anchor="start" fill="#0969da" font-size="18" font-weight="600">Fast</text>
+<line x1="917.00" y1="440.00" x2="955.00" y2="440.00" stroke="#1a7f37" stroke-width="3"/>
+<text x="966.00" y="446.00" text-anchor="start" fill="#1a7f37" font-size="18" font-weight="600">Ultra-fast</text>
+<text x="32.00" y="478.00" text-anchor="start" fill="#57606a" font-size="18" font-weight="400">Time zero marks the input midpoint. Output voltage is measured from the 6.7 V return.</text>
+<text x="98.00" y="524.00" text-anchor="start" fill="#1f2328" font-size="21" font-weight="700">Rising edge</text>
+<line x1="98.00" y1="546.00" x2="98.00" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="98.00" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">−1</text>
+<line x1="147.22" y1="546.00" x2="147.22" y2="740.00" stroke="#afb8c1" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="147.22" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">0</text>
+<line x1="245.67" y1="546.00" x2="245.67" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="245.67" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">2</text>
+<line x1="344.11" y1="546.00" x2="344.11" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="344.11" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">4</text>
+<line x1="442.56" y1="546.00" x2="442.56" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="442.56" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">6</text>
+<line x1="541.00" y1="546.00" x2="541.00" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="541.00" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">8</text>
+<line x1="98.00" y1="733.00" x2="541.00" y2="733.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="85.00" y="739.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">0 V</text>
+<line x1="98.00" y1="643.00" x2="541.00" y2="643.00" stroke="#8c959f" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="85.00" y="649.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">1.65 V</text>
+<line x1="98.00" y1="553.00" x2="541.00" y2="553.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="85.00" y="559.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">3.3 V</text>
+<polyline points="98.00,733.00 365.36,733.01 382.59,733.16 403.51,733.74 408.43,733.40 410.89,732.91 413.35,732.12 417.04,730.30 419.50,728.58 421.96,726.34 424.42,723.43 426.89,719.58 428.12,717.14 429.35,714.20 430.58,710.61 431.81,706.27 433.04,701.16 435.50,688.82 439.19,666.86 441.65,650.40 447.81,606.49 452.26,577.98 453.80,570.35 454.72,566.71 455.95,562.89 457.18,560.03 458.11,558.40 459.34,556.76 460.57,555.60 461.49,554.98 462.72,554.37 464.26,553.88 468.26,553.31 481.80,553.04 541.00,553.00" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="98.00,733.00 215.23,732.96 218.61,732.46 219.84,731.86 223.23,729.77 226.61,728.48 229.07,727.77 230.92,726.69 232.15,726.22 233.07,726.07 234.30,726.19 235.53,726.66 241.07,729.85 244.76,731.32 247.84,732.06 256.76,733.59 263.41,734.13 268.26,734.02 270.72,733.48 271.95,732.99 273.18,732.32 274.72,731.22 276.87,729.08 278.10,727.50 280.57,723.35 281.80,720.62 283.03,717.24 284.26,712.96 285.49,707.74 287.95,694.66 290.41,679.15 300.25,611.26 304.41,586.66 306.25,577.01 308.21,568.11 309.44,563.78 310.36,561.23 311.59,558.64 312.82,556.81 313.74,555.83 314.98,554.88 316.21,554.25 318.36,553.62 320.51,553.32 329.43,553.05 541.00,553.00" fill="none" stroke="#1a7f37" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="98.00,733.00 122.61,733.00 171.83,553.00 541.00,553.00" fill="none" stroke="#1f2328" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="147.22" cy="643.00" r="5.5" fill="#1f2328" stroke="#fff" stroke-width="2"/>
+<circle cx="295.63" cy="643.00" r="5.5" fill="#1a7f37" stroke="#fff" stroke-width="2"/>
+<text x="274.63" y="626.00" text-anchor="end" fill="#1a7f37" font-size="18" font-weight="700">3.015 ns</text>
+<circle cx="442.71" cy="643.00" r="5.5" fill="#0969da" stroke="#fff" stroke-width="2"/>
+<text x="421.71" y="626.00" text-anchor="end" fill="#0969da" font-size="18" font-weight="700">6.003 ns</text>
+<text x="319.50" y="799.00" text-anchor="middle" fill="#57606a" font-size="18" font-weight="400">Time from input midpoint (ns)</text>
+<text x="648.00" y="524.00" text-anchor="start" fill="#1f2328" font-size="21" font-weight="700">Falling edge</text>
+<line x1="648.00" y1="546.00" x2="648.00" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="648.00" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">−1</text>
+<line x1="697.22" y1="546.00" x2="697.22" y2="740.00" stroke="#afb8c1" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="697.22" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">0</text>
+<line x1="795.67" y1="546.00" x2="795.67" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="795.67" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">2</text>
+<line x1="894.11" y1="546.00" x2="894.11" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="894.11" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">4</text>
+<line x1="992.56" y1="546.00" x2="992.56" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="992.56" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">6</text>
+<line x1="1091.00" y1="546.00" x2="1091.00" y2="740.00" stroke="#eaeef2" stroke-width="1"/>
+<text x="1091.00" y="762.00" text-anchor="middle" fill="#57606a" font-size="16" font-weight="400">8</text>
+<line x1="648.00" y1="733.00" x2="1091.00" y2="733.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="635.00" y="739.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">0 V</text>
+<line x1="648.00" y1="643.00" x2="1091.00" y2="643.00" stroke="#8c959f" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="635.00" y="649.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">1.65 V</text>
+<line x1="648.00" y1="553.00" x2="1091.00" y2="553.00" stroke="#d8dee4" stroke-width="1"/>
+<text x="635.00" y="559.00" text-anchor="end" fill="#57606a" font-size="16" font-weight="400">3.3 V</text>
+<polyline points="648.00,553.00 715.17,553.06 729.79,552.65 747.63,553.13 787.93,553.13 808.85,553.41 851.92,553.06 960.21,553.01 973.75,552.77 982.36,552.39 986.05,551.93 992.20,550.72 993.43,551.25 994.66,553.24 995.90,556.97 997.13,562.68 998.05,568.75 999.20,578.70 1000.59,593.00 1006.12,658.81 1007.66,675.64 1009.51,693.11 1011.66,708.72 1012.89,715.11 1013.82,718.86 1015.05,722.74 1015.97,724.96 1017.20,727.23 1018.43,728.86 1020.58,730.70 1022.12,731.49 1023.97,732.09 1027.35,732.64 1031.66,732.88 1038.43,732.97 1091.00,733.00" fill="none" stroke="#0969da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="648.00,553.00 715.17,553.06 723.52,552.73 731.03,552.65 747.64,553.13 770.41,553.31 776.56,553.02 784.87,552.92 793.79,553.30 815.08,553.45 824.02,553.26 832.63,552.73 837.55,552.14 844.01,550.67 845.24,551.09 846.48,552.80 847.71,556.15 848.94,561.36 850.17,569.00 851.40,579.37 853.86,604.35 860.78,682.37 862.93,701.73 864.16,710.17 865.09,715.22 866.32,720.48 867.24,723.48 868.47,726.51 869.70,728.65 870.62,729.82 871.86,730.96 874.01,732.15 875.55,732.61 877.39,732.91 882.93,733.16 922.00,733.02 1091.00,733.00" fill="none" stroke="#1a7f37" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="648.00,553.00 672.61,553.00 721.83,733.00 1091.00,733.00" fill="none" stroke="#1f2328" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<circle cx="697.22" cy="643.00" r="5.5" fill="#1f2328" stroke="#fff" stroke-width="2"/>
+<circle cx="857.26" cy="643.00" r="5.5" fill="#1a7f37" stroke="#fff" stroke-width="2"/>
+<text x="836.26" y="626.00" text-anchor="end" fill="#1a7f37" font-size="18" font-weight="700">3.251 ns</text>
+<circle cx="1004.79" cy="643.00" r="5.5" fill="#0969da" stroke="#fff" stroke-width="2"/>
+<text x="983.79" y="626.00" text-anchor="end" fill="#0969da" font-size="18" font-weight="700">6.249 ns</text>
+<text x="869.50" y="799.00" text-anchor="middle" fill="#57606a" font-size="18" font-weight="400">Time from input midpoint (ns)</text>
+</g>
+</svg>

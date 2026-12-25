@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="808" viewBox="0 0 1340 808" font-family="Arial, Helvetica, sans-serif"><title>Floating level shifter, C1. Transistor pairs, detectors, latch and pulse steering.</title><rect width="1340" height="808" fill="#ffffff"/>
+<text x="32" y="42" font-size="25" font-weight="700" fill="#1f2933" text-anchor="start">High-voltage branches</text>
+<text x="683" y="42" font-size="25" font-weight="700" fill="#1f2933" text-anchor="start">Edge detection and latch</text>
+<path d="M32 61H625 M683 61H1308 M653 31V756" stroke="#d1d9e0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M100 112H587" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="340" y="97" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">P4   /   10.0 V</text>
+<path d="M100 112V148 M100 236V274H182" stroke="#1a7f37" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M100 148v24h-15v40h15v24 M78 174v36 M78 192h-20" stroke="#1a7f37" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="72" cy="192" r="5" fill="white" stroke="#1a7f37" stroke-width="2"/>
+<text x="51" y="198" font-size="18" font-weight="400" fill="#1a7f37" text-anchor="end">N11</text>
+<text x="111" y="198" font-size="20" font-weight="700" fill="#1a7f37" text-anchor="start">I5</text>
+<path d="M267 112V148 M267 236V326 M267 274H182V389" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M267 148v24h-15v40h15v24 M245 174v36 M245 192h-20" stroke="#1f2933" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="239" cy="192" r="5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="218" y="198" font-size="18" font-weight="400" fill="#0969da" text-anchor="end">N10</text>
+<text x="278" y="198" font-size="20" font-weight="700" fill="#1f2933" text-anchor="start">I4</text>
+<circle cx="182" cy="274" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<circle cx="267" cy="274" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<text x="182" y="259" font-size="19" font-weight="700" fill="#0969da" text-anchor="middle">N9</text>
+<circle cx="267" cy="112" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<path d="M267 326v24h-15v40h15v24 M245 352v36 M245 370h-20" stroke="#1f2933" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="232" y="359" font-size="18" font-weight="400" fill="#0969da" text-anchor="end">N10</text>
+<text x="278" y="376" font-size="20" font-weight="700" fill="#1f2933" text-anchor="start">I3</text>
+<path d="M267 414V467h-15m15 0h15" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="267" y="492" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">P3</text>
+<path d="M182 389v24h-15v40h15v24 M160 415v36 M160 433h-20" stroke="#1f2933" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="154" cy="433" r="5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="133" y="439" font-size="18" font-weight="400" fill="#0969da" text-anchor="end">P3</text>
+<text x="193" y="439" font-size="20" font-weight="700" fill="#1f2933" text-anchor="start">I2</text>
+<path d="M182 477V549" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="172" y="520" font-size="18" font-weight="400" fill="#576574" text-anchor="end">N8</text>
+<path d="M182 549v24h-15v40h15v24 M160 575v36 M160 593h-20" stroke="#1f2933" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="133" y="599" font-size="18" font-weight="400" fill="#0969da" text-anchor="end">P2</text>
+<text x="193" y="599" font-size="20" font-weight="700" fill="#1f2933" text-anchor="start">I1</text>
+<path d="M182 637V668" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M420 112V148 M420 236V274H502" stroke="#1a7f37" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M420 148v24h-15v40h15v24 M398 174v36 M398 192h-20" stroke="#1a7f37" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="392" cy="192" r="5" fill="white" stroke="#1a7f37" stroke-width="2"/>
+<text x="371" y="198" font-size="18" font-weight="400" fill="#1a7f37" text-anchor="end">N16</text>
+<text x="431" y="198" font-size="20" font-weight="700" fill="#1a7f37" text-anchor="start">I11</text>
+<path d="M587 112V148 M587 236V326 M587 274H502V389" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M587 148v24h-15v40h15v24 M565 174v36 M565 192h-20" stroke="#1f2933" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="559" cy="192" r="5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="538" y="198" font-size="18" font-weight="400" fill="#0969da" text-anchor="end">N15</text>
+<text x="598" y="198" font-size="20" font-weight="700" fill="#1f2933" text-anchor="start">I10</text>
+<circle cx="502" cy="274" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<circle cx="587" cy="274" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<text x="502" y="259" font-size="19" font-weight="700" fill="#0969da" text-anchor="middle">N14</text>
+<circle cx="420" cy="112" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<path d="M587 326v24h-15v40h15v24 M565 352v36 M565 370h-20" stroke="#1f2933" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="552" y="359" font-size="18" font-weight="400" fill="#0969da" text-anchor="end">N15</text>
+<text x="598" y="376" font-size="20" font-weight="700" fill="#1f2933" text-anchor="start">I9</text>
+<path d="M587 414V467h-15m15 0h15" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="587" y="492" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">P3</text>
+<path d="M502 389v24h-15v40h15v24 M480 415v36 M480 433h-20" stroke="#1f2933" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="474" cy="433" r="5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="453" y="439" font-size="18" font-weight="400" fill="#0969da" text-anchor="end">P3</text>
+<text x="513" y="439" font-size="20" font-weight="700" fill="#1f2933" text-anchor="start">I8</text>
+<path d="M502 477V549" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="492" y="520" font-size="18" font-weight="400" fill="#576574" text-anchor="end">N13</text>
+<path d="M502 549v24h-15v40h15v24 M480 575v36 M480 593h-20" stroke="#1f2933" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="453" y="599" font-size="18" font-weight="400" fill="#0969da" text-anchor="end">N12</text>
+<text x="513" y="599" font-size="20" font-weight="700" fill="#1f2933" text-anchor="start">I7</text>
+<path d="M502 637V668" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M128 668H555" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="342" y="694" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">P1   /   0 V</text>
+<circle cx="182" cy="668" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<circle cx="502" cy="668" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<path d="M241 721v42l42 -21Z" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<circle cx="289" cy="742" r="5.5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="260" y="709" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">I6</text>
+<path d="M199 742H241 M295 742H337" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="190" y="748" font-size="19" font-weight="700" fill="#0969da" text-anchor="end">P2</text>
+<text x="348" y="748" font-size="19" font-weight="700" fill="#0969da" text-anchor="start">N12</text>
+<text x="428" y="748" font-size="18" font-weight="400" fill="#576574" text-anchor="start">P5 / P1 supply</text>
+<path d="M771 118v42l42 -21Z" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<circle cx="819" cy="139" r="5.5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="790" y="106" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">I13</text>
+<path d="M744 139H771 M825 139H1070 M872 139V101H912 M966 101H987" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="872" cy="139" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<path d="M912 80v42l42 -21Z" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<circle cx="960" cy="101" r="5.5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="960" y="84" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">I15</text>
+<text x="735" y="145" font-size="19" font-weight="700" fill="#0969da" text-anchor="end">N9</text>
+<text x="997" y="107" font-size="19" font-weight="700" fill="#0969da" text-anchor="start">N15</text>
+<text x="986" y="130" font-size="19" font-weight="700" fill="#0969da" text-anchor="middle">N18</text>
+<path d="M1070 126h31a29 29 0 0 1 0 58h-31Z" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<circle cx="1136" cy="155" r="5.5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="1096" y="161" font-size="18" font-weight="700" fill="#1f2933" text-anchor="middle">I17</text>
+<path d="M1142 155H1228" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="1239" y="161" font-size="19" font-weight="700" fill="#0969da" text-anchor="start">N19</text>
+<path d="M771 330v42l42 -21Z" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<circle cx="819" cy="351" r="5.5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="790" y="318" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">I12</text>
+<path d="M744 351H771 M825 351H1070 M872 351V423H912 M966 423H987" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="872" cy="351" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<path d="M912 402v42l42 -21Z" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<circle cx="960" cy="423" r="5.5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="931" y="390" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">I14</text>
+<text x="735" y="357" font-size="19" font-weight="700" fill="#0969da" text-anchor="end">N14</text>
+<text x="997" y="429" font-size="19" font-weight="700" fill="#0969da" text-anchor="start">N10</text>
+<text x="986" y="375" font-size="19" font-weight="700" fill="#0969da" text-anchor="middle">N17</text>
+<path d="M1070 306h31a29 29 0 0 1 0 58h-31Z" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<circle cx="1136" cy="335" r="5.5" fill="white" stroke="#1f2933" stroke-width="2"/>
+<text x="1096" y="341" font-size="18" font-weight="700" fill="#1f2933" text-anchor="middle">I16</text>
+<path d="M1142 335H1228" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="1239" y="341" font-size="19" font-weight="700" fill="#0969da" text-anchor="start">P7</text>
+<path d="M1179 155V203L1036 287V319H1070 M1179 335V287L1036 203V171H1070" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="1179" cy="155" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<circle cx="1179" cy="335" r="4" fill="#424d59" stroke="#424d59" stroke-width="2"/>
+<text x="692" y="229" font-size="19" font-weight="400" fill="#576574" text-anchor="start">I13 and I12 sense the first</text>
+<text x="692" y="255" font-size="19" font-weight="400" fill="#576574" text-anchor="start">drop on N9 or N14.</text>
+<text x="692" y="293" font-size="19" font-weight="400" fill="#576574" text-anchor="start">I15 and I14 drive the clamps.</text>
+<text x="683" y="499" font-size="25" font-weight="700" fill="#1f2933" text-anchor="start">Transient pull-up control</text>
+<path d="M683 518H1308" stroke="#d1d9e0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M824 613h31a29 29 0 0 1 0 58h-31Z" stroke="#1a7f37" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<circle cx="890" cy="642" r="5.5" fill="white" stroke="#1a7f37" stroke-width="2"/>
+<text x="850" y="648" font-size="18" font-weight="700" fill="#1a7f37" text-anchor="middle">I18</text>
+<path d="M768 605H788L809 624H824" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="759" y="611" font-size="19" font-weight="700" fill="#0969da" text-anchor="end">P6</text>
+<path d="M768 642H788L809 642H824" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="759" y="648" font-size="19" font-weight="700" fill="#0969da" text-anchor="end">N18</text>
+<path d="M768 679H788L809 660H824" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="759" y="685" font-size="19" font-weight="700" fill="#0969da" text-anchor="end">N17</text>
+<path d="M896 642H969V599H1088 M969 642V685H1088" stroke="#1a7f37" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="969" cy="642" r="4" fill="#1a7f37" stroke="#1a7f37" stroke-width="2"/>
+<text x="935" y="632" font-size="19" font-weight="700" fill="#1a7f37" text-anchor="middle">N20</text>
+<path d="M1082 556Q1124 554 1149 584 Q1124 614 1082 612 Q1099 584 1082 556Z" stroke="#1a7f37" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<text x="1113" y="590" font-size="17" font-weight="700" fill="#1a7f37" text-anchor="middle">I20</text>
+<path d="M1046 569H1088 M1149 584H1200" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="1037" y="575" font-size="19" font-weight="700" fill="#0969da" text-anchor="end">N19</text>
+<text x="1212" y="590" font-size="19" font-weight="700" fill="#1a7f37" text-anchor="start">N11</text>
+<path d="M1082 672Q1124 670 1149 700 Q1124 730 1082 728 Q1099 700 1082 672Z" stroke="#1a7f37" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"/>
+<text x="1113" y="706" font-size="17" font-weight="700" fill="#1a7f37" text-anchor="middle">I19</text>
+<path d="M1046 715H1088 M1149 700H1200" stroke="#424d59" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="1037" y="721" font-size="19" font-weight="700" fill="#0969da" text-anchor="end">P7</text>
+<text x="1212" y="706" font-size="19" font-weight="700" fill="#1a7f37" text-anchor="start">N16</text>
+<text x="683" y="759" font-size="19" font-weight="400" fill="#1a7f37" text-anchor="start">Green paths switch on briefly when P6 is high.</text>
+<path d="M32 777H1308" stroke="#d1d9e0" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="32" y="799" font-size="17" font-weight="400" fill="#576574" text-anchor="start">C1   /   Matching labels connect across sections. Body, isolation and logic supply pins are omitted.</text>
+</svg>
